@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            color: #222;
+            transition: 0.3s;
+        }
+
+        header {
+            background: #22223b;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: #c9ada7;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #c9ada7;
+        }
+
+        section {
+            padding: 70px 10%;
+            text-align: center;
+        }
+
+        .home {
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .home h1 {
+            font-size: 40px;
+            color: #4a4e69;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            color: #4a4e69;
+        }
+
+        .skills, .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 200px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #0002;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        button {
+            background: #4a4e69;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #22223b;
+        }
+
+        #contact p {
+            margin: 12px;
+        }
+
+        footer {
+            background: #22223b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Dark mode */
+        .dark {
+            background: #171717;
+            color: white;
+        }
+
+        .dark h2, .dark .home h1 {
+            color: #c9ada7;
+        }
+
+        .dark .card {
+            background: #303030;
+            color: white;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <h1>Hello, I'm Devipriya!</h1>
+        <p>IT Student | Cloud Computing Enthusiast | Web Developer</p>
+        <button onclick="showMessage()">Know More About Me</button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am an Information Technology student passionate about
+            Cloud Computing, Web Development and learning new technologies.
+            I enjoy solving problems and building projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Java</div>
+            <div class="card">Linux</div>
+            <div class="card">AWS</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>Personal portfolio using HTML, CSS and JS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Weather App</h3>
+                <p>A weather application using Python.</p>
+            </div>
+
+            <div class="card">
+                <h3>Student Management</h3>
+                <p>A web application for managing students.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: your-email@example.com</p>
+        <p>GitHub: github.com/yourusername</p>
+
+        <button onclick="toggleMode()">Change Theme</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Devipriya | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to my portfolio website!");
+        }
+
+        function toggleMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
